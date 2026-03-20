@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon High-Speed Racing</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-layer">
+            <div id="score-board">Score: <span id="score">0</span></div>
+            
+            <div id="start-screen" class="screen">
+                <h1>NEON RACER</h1>
+                <p>Use Left/Right Arrow Keys or A/D to steer</p>
+                <p>Dodge the enemy cars!</p>
+                <button id="start-btn" class="btn">Start Racing</button>
+            </div>
+
+            <div id="game-over-screen" class="screen hidden">
+                <h1>CRASHED!</h1>
+                <p>Final Score: <span id="final-score">0</span></p>
+                <button id="restart-btn" class="btn">Race Again</button>
+            </div>
+        </div>
+        
+        <div id="game-area">
+            <canvas id="gameCanvas" width="400" height="600"></canvas>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
